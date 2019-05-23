@@ -1,0 +1,1 @@
+https://pages.awscloud.com/traincert_Partner-Classes-Schedule_AsiaPacific.html#JP
