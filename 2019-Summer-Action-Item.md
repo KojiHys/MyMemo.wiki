@@ -1,5 +1,6 @@
-Kubernetes
- Katacoda
-Python自習
-CI/CD
+* Kubernetes
+*  Katacoda
+* Python自習
+* Development the Bot for bitFlyer
+* CI/CD
 
